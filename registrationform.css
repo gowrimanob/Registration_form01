@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    position: relative;
+
+}
+
+.titlecol span,
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+
+}
+
+/* .logo1{
+    height: 40px;
+    width: 40px;
+    border: 1px solid black;
+    background-color: beige;
+    background-image: linear-gradient(black,linear-gradient);
+} */
+.header {
+    height: 100px;
+    width: 100%;
+    background-color: rgb(54, 158, 158);
+    color: aliceblue;
+    display: inline-block;
+
+}
+
+
+input {
+    padding: 3px;
+    margin: 3px;
+}
+
+.edu {
+    font-size: 30px;
+    margin-left: 90px;
+    margin-top: 20px;
+
+}
+
+.scl {
+    width: 200px;
+    font-size: 10px;
+    color: rgb(19, 41, 41);
+    margin-left: 125px;
+
+}
+
+.titlecol {
+    margin: 20px 100px;
+}
+
+.titlecol span {
+    font-size: 40px;
+}
+
+.titlecol1 {
+    color: rgb(54, 158, 158);
+}
+
+
+.rog input {
+    width: 20px;
+    margin-top: 10px;
+}
+
+.titlecol,
+.rog {
+    position: absolute;
+}
+
+.rog {
+    right: 100px;
+    margin-top: 50px;
+}
+
+.sec2 {
+    margin-top: 140px;
+    margin-left: 100px;
+
+}
+
+hr {
+    border: 1px solid rgb(33, 75, 75);
+    width: 40px;
+    margin-top: 10px;
+}
+
+form {
+    margin-top: 10px;
+
+}
+
+form td {
+    padding: 6px;
+
+}
+
+.space2 {
+    margin-left: 350px;
+}
+
+table td {
+    font-size: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+table input {
+    height: 15px;
+    width: 250px;
+}
+
+.dob {
+    width: 20px;
+}
+
+.genip {
+    display: inline;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+.sign {
+    float: right;
+    padding: 10px;
+    margin-right: 20px;
+    border-top: 1px solid rgb(33, 75, 75);
+
+}
+
+.space4 {
+    margin-right: 70px;
+}
+
+.space3 {
+    margin-left: 290px;
+}
+td input[type="checkbox"]{
+    height: 20px;
+    width: 20px;
+}
+
+.footer {
+
+    max-width: 100%;
+    background-color: rgb(54, 158, 158);
+    height: 20px;
+    margin-top: 40px;
+}
+
+.thankyou {
+    text-align: right;
+    margin-right: 90px;
+
+}
+
+.thank {
+    font-size: 14px;
+    width: 300px;
+    margin-left: auto;
+    /* pushes text to right neatly */
+}
+
+/* 
+table input {
+    height: 25px;
+}
+ */
